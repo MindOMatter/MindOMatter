@@ -8,6 +8,8 @@ growing it (SEO, Google Ads, Meta ads, social media), and supplying dedicated de
 
 ## Latest from the blog
 <!-- BLOG:START -->
+- **13 Dec 2026** · [WhatsApp Business API Cost in India (2027): Price per Message and Example Monthly Bills](https://mindomatter.in/blog/whatsapp-business-api-cost-india)  
+  Meta's rupee rates per message, the free service messages, and three worked monthly bills.
 <!-- BLOG:END -->
 
 ## Free tools (no signup)
