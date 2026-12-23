@@ -1,8 +1,7 @@
 # Mind Over Matter Technologies
 
-**We Code, You Grow.** A software development and digital marketing company in Surat, India.
-One team handles three jobs: building the product (e-commerce, MVPs, SaaS, web and mobile apps),
-growing it (SEO, Google Ads, Meta ads, social media), and supplying dedicated developers as the work expands.
+**We Code, You Grow.** A full-stack software development studio in Surat, India.
+One team handles two jobs: building the product (e-commerce, MVPs, SaaS, web and mobile apps) and supplying dedicated developers as the work expands.
 
 [Website](https://mindomatter.in) · [Blog](https://mindomatter.in/blog) · [Free tools](https://mindomatter.in/tools) · [Pricing](https://mindomatter.in/pricing) · [Contact](https://mindomatter.in/contact)
 
@@ -18,4 +17,4 @@ Meesho / Flipkart / Amazon profit calculators, Google review QR, SPF and DMARC c
 https://mindomatter.in/tools
 
 ## Contact
-info@mindomatter.in · +91 98984 88122 · [LinkedIn](https://www.linkedin.com/company/mind-over-matter-technologies/) · [X](https://x.com/MOMT_IT)
+admin@mindomatter.in · +91 98984 88122 · [LinkedIn](https://www.linkedin.com/company/mind-over-matter-technologies/) · [X](https://x.com/MOMT_IT)
