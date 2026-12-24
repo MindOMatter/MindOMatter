@@ -7,6 +7,8 @@ One team handles two jobs: building the product (e-commerce, MVPs, SaaS, web and
 
 ## Latest from the blog
 <!-- BLOG:START -->
+- **24 Dec 2026** · [ChatGPT can now use your computer. What should you let it do?](https://mindomatter.in/blog/chatgpt-can-use-your-computer)  
+  A plain guide for business owners: which small jobs to let it help with, and which ones not to leave it alone with.
 - **13 Dec 2026** · [WhatsApp Business API Cost in India (2027): Price per Message and Example Monthly Bills](https://mindomatter.in/blog/whatsapp-business-api-cost-india)  
   Meta's rupee rates per message, the free service messages, and three worked monthly bills.
 <!-- BLOG:END -->
