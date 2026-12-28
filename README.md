@@ -7,6 +7,8 @@ One team handles two jobs: building the product (e-commerce, MVPs, SaaS, web and
 
 ## Latest from the blog
 <!-- BLOG:START -->
+- **28 Dec 2026** · [AI can now do the work. Checking it is still your job.](https://mindomatter.in/blog/ai-news-december-2026)  
+  AI tools can now sign in to websites, run small errands and build apps from a phone. We look at what’s new this month, and how to check the work before a...
 - **24 Dec 2026** · [ChatGPT can now use your computer. What should you let it do?](https://mindomatter.in/blog/chatgpt-can-use-your-computer)  
   A plain guide for business owners: which small jobs to let it help with, and which ones not to leave it alone with.
 - **13 Dec 2026** · [WhatsApp Business API Cost in India (2027): Price per Message and Example Monthly Bills](https://mindomatter.in/blog/whatsapp-business-api-cost-india)  
