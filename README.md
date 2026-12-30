@@ -7,6 +7,8 @@ One team handles two jobs: building the product (e-commerce, MVPs, SaaS, web and
 
 ## Latest from the blog
 <!-- BLOG:START -->
+- **30 Dec 2026** · [Your business runs fine. Until someone asks, "Where is that order?](https://mindomatter.in/blog/going-digital-manufacturing-business)  
+  Stock on paper, orders in chats and reports that arrive too late. We go through a normal working day and show what can be made digital, what to do first,...
 - **28 Dec 2026** · [AI can now do the work. Checking it is still your job.](https://mindomatter.in/blog/ai-news-december-2026)  
   AI tools can now sign in to websites, run small errands and build apps from a phone. We look at what’s new this month, and how to check the work before a...
 - **24 Dec 2026** · [ChatGPT can now use your computer. What should you let it do?](https://mindomatter.in/blog/chatgpt-can-use-your-computer)  
